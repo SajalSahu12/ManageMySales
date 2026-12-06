@@ -1,3 +1,4 @@
-a=10
+a=int(input())
+b=int(input())
 
-print(a)
+print(a+b)
